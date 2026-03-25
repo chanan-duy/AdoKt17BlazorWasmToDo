@@ -1,5 +1,7 @@
 html, body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2937;
 }
 
 h1:focus {
@@ -22,6 +24,14 @@ a, .btn-link {
 
 .content {
     padding-top: 1.1rem;
+}
+
+.todo-page {
+    width: 100%;
+}
+
+.task-created-at {
+    font-size: 0.75rem;
 }
 
 .valid.modified:not([type=checkbox]) {
@@ -64,7 +74,7 @@ a, .btn-link {
 }
 
     .blazor-error-boundary::after {
-        content: "An error has occurred."
+        content: "something went wrong."
     }
 
 .loading-progress {
